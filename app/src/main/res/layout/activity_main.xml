@@ -27,7 +27,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="NAMA LENGKAP KAMU"
+        android:text="Carla Tandiono"
         android:textSize="16sp"
         android:textStyle="bold"
         android:textColor="#212121"
@@ -43,7 +43,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="NIM KAMU"
+        android:text="03081240030"
         android:textSize="16sp"
         android:textStyle="bold"
         android:textColor="#212121"
@@ -59,7 +59,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="NAMA FAKULTAS KAMU"
+        android:text="Fakultas Artificial Intelligence dan Data Science"
         android:textSize="16sp"
         android:textStyle="bold"
         android:textColor="#212121"
@@ -75,7 +75,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="NAMA PRODI KAMU"
+        android:text="Sistem Informasi"
         android:textSize="16sp"
         android:textStyle="bold"
         android:textColor="#212121"
@@ -91,7 +91,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="KONSENTRASI KAMU"
+        android:text="UI/UX"
         android:textSize="16sp"
         android:textStyle="bold"
         android:textColor="#212121"/>
