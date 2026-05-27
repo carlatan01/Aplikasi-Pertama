@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "edu.uph.m24si1.aplikasipertama"
+    namespace = "edu.uph.m24si1.tugas2"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "edu.uph.m24si1.aplikasipertama"
+        applicationId = "edu.uph.m24si1.tugas2"
         minSdk = 30
         targetSdk = 36
         versionCode = 1

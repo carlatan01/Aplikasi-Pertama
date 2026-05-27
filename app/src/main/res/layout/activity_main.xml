@@ -3,7 +3,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
     android:padding="32dp"
     android:background="#FFFFFF">
 
@@ -11,88 +10,77 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Profil Mahasiswa"
-        android:textSize="24sp"
+        android:text="Kalkulator Sederhana : Felix"
+        android:textSize="22sp"
         android:textStyle="bold"
-        android:textColor="#2196F3"
+        android:textColor="#1A237E"
         android:layout_marginBottom="32dp"/>
 
-    <!-- Nama Lengkap -->
-    <TextView
-        android:layout_width="wrap_content"
+    <!-- Input A -->
+    <EditText
+        android:id="@+id/etNilaiA"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Nama Lengkap"
-        android:textSize="12sp"
-        android:textColor="#9E9E9E"/>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Carla Tandiono"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:textColor="#212121"
-        android:layout_marginBottom="20dp"/>
+        android:hint="Nilai Pertama (A)"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="16dp"/>
 
-    <!-- NIM -->
-    <TextView
-        android:layout_width="wrap_content"
+    <!-- Input B -->
+    <EditText
+        android:id="@+id/etNilaiB"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Nomor Induk Mahasiswa"
-        android:textSize="12sp"
-        android:textColor="#9E9E9E"/>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="03081240030"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:textColor="#212121"
-        android:layout_marginBottom="20dp"/>
+        android:hint="Nilai Kedua (B)"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="32dp"/>
 
-    <!-- Fakultas -->
-    <TextView
-        android:layout_width="wrap_content"
+    <!-- Tombol-tombol -->
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Fakultas"
-        android:textSize="12sp"
-        android:textColor="#9E9E9E"/>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Fakultas Artificial Intelligence dan Data Science"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:textColor="#212121"
-        android:layout_marginBottom="20dp"/>
+        android:orientation="horizontal"
+        android:layout_marginBottom="32dp">
 
-    <!-- Program Studi -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Program Studi"
-        android:textSize="12sp"
-        android:textColor="#9E9E9E"/>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Sistem Informasi"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:textColor="#212121"
-        android:layout_marginBottom="20dp"/>
+        <Button
+            android:id="@+id/btnTambah"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tambah"
+            android:layout_marginEnd="8dp"/>
 
-    <!-- Konsentrasi -->
+        <Button
+            android:id="@+id/btnKali"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Kali"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnBagi"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Bagi"/>
+
+    </LinearLayout>
+
+    <!-- Hasil -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Konsentrasi"
-        android:textSize="12sp"
-        android:textColor="#9E9E9E"/>
+        android:text="Hasil"
+        android:textSize="14sp"
+        android:textColor="#9E9E9E"
+        android:layout_marginBottom="4dp"/>
+
     <TextView
+        android:id="@+id/tvHasil"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="UI/UX"
-        android:textSize="16sp"
+        android:text="-"
+        android:textSize="28sp"
         android:textStyle="bold"
         android:textColor="#212121"/>
 
